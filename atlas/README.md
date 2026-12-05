@@ -1,14 +1,14 @@
 # star-freight-client: how it works
 
-Mapped at 2026-11-11 from commit 86e0ff0 by Atlas 1.26.0.
+Mapped at 2026-12-05 from commit 279b9d3 by Atlas 1.28.0.
 
 ## What this is
 
 6 parts, mostly images (74 files) and Markdown (18); code in GDScript (4), CSS (2), TypeScript (2), Astro (1), JavaScript (1), Python (1) and shell (1). Work enters through 3 doors; the busiest is the game, which reaches 2 parts. It deploys a site to GitHub Pages. People run the game.
 
-## What changed since 2026-10-01 (659f5b3)
+## What changed since 2026-11-11 (86e0ff0)
 
-Nothing structural changed since 2026-10-01; 2 files changed content.
+Nothing structural changed since 2026-11-11; 2 files changed content.
 
 ## What comes in
 
@@ -59,7 +59,7 @@ Nothing in this repository writes to a tracked place this map can see.
 
 ## Hand-authored
 
-People write .github/, assets/, the repository root and site/. Nothing in this repository writes to them.
+People write .github/, the repository root and site/. Nothing in this repository writes to them. The data in assets/ is written by no code in this repository.
 
 ## Where to start
 
