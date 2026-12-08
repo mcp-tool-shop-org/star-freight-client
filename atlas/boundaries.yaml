@@ -8,6 +8,10 @@ boundaries:
     globs:
       - assets/**
     role: data
+  - name: fuzz
+    globs:
+      - fuzz/**
+    role: test
   - name: root
     globs:
       - "*"
@@ -24,3 +28,7 @@ boundaries:
     globs:
       - site/**
     role: site
+  - name: tests
+    globs:
+      - tests/**
+    role: test

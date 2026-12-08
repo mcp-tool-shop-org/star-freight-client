@@ -8,7 +8,11 @@
 
 ## Reporting a Vulnerability
 
-Email: **64996768+mcp-tool-shop@users.noreply.github.com**
+Please do **not** open a public GitHub issue for a security vulnerability.
+
+Report vulnerabilities privately through
+[GitHub Security Advisories](https://github.com/mcp-tool-shop-org/star-freight-client/security/advisories/new)
+or by email to **64996768+mcp-tool-shop@users.noreply.github.com**.
 
 Include:
 - Description of the vulnerability
